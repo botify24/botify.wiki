@@ -1,8 +1,7 @@
 <ul>
-  <li>Top level page
+  <li>Боты
     <ul>
-      <li>Sub-page</li>
-      <li>Sub-page two</li>
+      <li>Как создать бота</li>
     </ul>
 </li>
 </ul>
