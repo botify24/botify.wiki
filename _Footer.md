@@ -1,1 +1,1 @@
-[Сайт](https://botify.store) [Инфо](https://t.me/botify_store) [Поддержка](htttps://t.me/botify_shop)
+[Сайт](https://botify.store) [Инфо](https://t.me/botify_store) [Поддержка](https://t.me/botify_shop)
